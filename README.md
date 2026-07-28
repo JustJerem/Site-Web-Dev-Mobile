@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# jeremieguillot.com
 
-## Getting Started
+Site web freelance de Jérémie Guillot — développeur mobile & web.
 
-First, run the development server:
+Next.js (App Router, TypeScript) en export statique, hébergé sur **GitHub Pages**, domaine chez **OVH**.
+
+## Développement
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build   # génère out/ (output: "export")
+```
 
-## Learn More
+## Déploiement
 
-To learn more about Next.js, take a look at the following resources:
+Automatique via GitHub Actions (`.github/workflows/`) à chaque push sur `main`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Le domaine personnalisé est défini par `public/CNAME` (`www.jeremieguillot.com`).
+Ne pas le supprimer : sans lui, chaque déploiement réinitialise le custom domain
+dans Settings → Pages et le certificat HTTPS n'est jamais émis.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+DNS OVH :
 
-## Deploy on Vercel
+| Type  | Nom | Valeur                               |
+|-------|-----|--------------------------------------|
+| A     | @   | 185.199.108.153 / .109 / .110 / .111 |
+| CNAME | www | justjerem.github.io.                 |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## i18n
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Locales gérées via `i18n-config.ts` et `dictionaries/`.
