@@ -111,13 +111,6 @@ export function Hero({ dictionary, lang }: { dictionary: Awaited<ReturnType<type
             
             {/* Socials Cluster */}
             <span className="inline-flex relative group/socials gap-2 sm:gap-0">
-                 
-                 {/* Twitter/X */}
-                 <Link href={content.personal.links.twitter} target="_blank" className="relative group/twitter">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-black text-white hover:opacity-100 transition-all duration-200 sm:transform sm:-rotate-6 sm:group-hover/socials:rotate-0 sm:group-hover/socials:translate-x-0 sm:translate-x-2 relative z-10">
-                        <span className="text-lg font-bold">X</span>
-                    </div>
-                 </Link>
 
                  {/* LinkedIn */}
                  <Link href={content.personal.links.linkedin} target="_blank" className="relative group/linkedin">
