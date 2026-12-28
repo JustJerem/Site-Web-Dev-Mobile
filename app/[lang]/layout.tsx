@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "../globals.css";
-import { i18n } from "@/i18n-config";
+import { AudienceNotice, AudienceScript } from "@/components/audience";
+import { getDictionary } from "@/dictionaries/get-dictionary";
+import { i18n, type Locale } from "@/i18n-config";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -25,12 +27,17 @@ export default async function RootLayout({
   params: Promise<{ lang: string }>;
 }>) {
   const { lang } = await params;
+  const dictionary = await getDictionary(lang as Locale);
   return (
     <html lang={lang}>
+      <head>
+        <AudienceScript lang={lang} />
+      </head>
       <body
         className={`${inter.variable} antialiased`}
       >
         {children}
+        <AudienceNotice dictionary={dictionary} lang={lang} />
       </body>
     </html>
   );
