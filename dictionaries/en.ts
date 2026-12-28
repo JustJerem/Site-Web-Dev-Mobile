@@ -18,6 +18,10 @@ export const en = {
     freelance_role: "Freelance Mobile Developer",
     footer_desc: "helping companies build high-quality mobile applications.",
   },
+  audience: {
+    notice: "This site counts its visits with Umami, on my own server: pages viewed, reading time, referring site, device type and approximate location. No cookies, and your IP address is not stored. Data is kept for 25 months.",
+    refuse: "Do not count my visits",
+  },
   apps: {
      papillons: "Guide des Papillons de France",
      secrets: "Secrets de Lyon",
