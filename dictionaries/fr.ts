@@ -18,10 +18,6 @@ export const fr = {
     freelance_role: "Développeur Mobile Freelance",
     footer_desc: "et j'aide les entreprises à créer des applications mobiles de haute qualité.",
   },
-  audience: {
-    notice: "Ce site compte ses visites avec Umami, sur mon propre serveur : pages vues, temps de lecture, site d'origine, type d'appareil et lieu approximatif. Aucun cookie, et votre adresse IP n'est pas enregistrée. Les mesures sont gardées 25 mois.",
-    refuse: "Ne pas compter mes visites",
-  },
   apps: {
      papillons: "Guide des Papillons de France",
      secrets: "Secrets de Lyon",
