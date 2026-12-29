@@ -18,15 +18,13 @@ export const en = {
     freelance_role: "Freelance Mobile Developer",
     footer_desc: "helping companies build high-quality mobile applications.",
   },
-  audience: {
-    notice: "This site counts its visits with Umami, on my own server: pages viewed, reading time, referring site, device type and approximate location. No cookies, and your IP address is not stored. Data is kept for 25 months.",
-    refuse: "Do not count my visits",
-  },
   apps: {
      papillons: "Guide des Papillons de France",
      secrets: "Secrets de Lyon",
      kenottes: "Kenottes",
-     bivy: "Bivy Club"
+     bivy: "Bivy Club",
+     trainguessr: "TrainGuessr",
+     petitlecteur: "Petit Lecteur",
   },
   tools: {
     back_home: "Back to home",
@@ -40,6 +38,34 @@ export const en = {
     android_desc: "The OS I build most of my apps for",
     kmp_desc: "The framework I use for cross-platform logic",
     swift_desc: "The framework I use for iOS apps",
+  },
+  kenottes: {
+    meta_title: "Kenottes | Guided brushing for gingival recession",
+    meta_description: "Kenottes guides toothbrushing for people with gingival recession or periodontitis: 20 zones, three brushes, bleeding and pain tracking.",
+    tagline: "Guided brushing for people with gingival recession or periodontitis.",
+    intro: "Kenottes times a three-brush protocol, zone by zone. The app shows where to brush, signals every change and keeps a record of bleeding and pain.",
+    protocol_title: "The protocol",
+    protocol_desc: "20 zones of 30 seconds, and 10 seconds to switch brushes. Durations can be adjusted in the app.",
+    columns: { brush: "Brush", area: "Surfaces", zones: "Zones", duration: "Duration" },
+    brushes: {
+      plate: { name: "Flat", area: "Large surfaces" },
+      conique: { name: "Conical", area: "Interdental spaces" },
+      toiture: { name: "Roof-shaped", area: "Inner surfaces" },
+    },
+    total: "Total with transitions",
+    tracking_title: "Tracking",
+    tracking: [
+      { name: "Check-in", desc: "After each session, you report any bleeding or pain." },
+      { name: "History", desc: "Sessions, bleeding and pain are gathered on one screen." },
+      { name: "Alert", desc: "After three painful check-ins in a row, the app suggests calling your dentist." },
+    ],
+    condition_title: "Gingival recession",
+    condition_desc: "It is the loss of tissue at the gum line, which exposes the roots of the teeth. It is commonly called receding gums. It can result from periodontitis, a disease that destroys the bone supporting the teeth, but also from brushing too hard.",
+    sources: "Sources (in French):",
+    source_msd: "MSD Manual",
+    source_ufsbd: "UFSBD",
+    availability: "The app is in development for iPhone and Android, in French. It is not on the App Store or Google Play yet.",
+    disclaimer: "Kenottes does not diagnose and does not replace a dentist's advice. Your dentist's brushing instructions come first.",
   },
   metadata: {
      title: "Jérémie Guillot | Freelance Mobile Developer",

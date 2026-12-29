@@ -18,15 +18,13 @@ export const fr = {
     freelance_role: "Développeur Mobile Freelance",
     footer_desc: "et j'aide les entreprises à créer des applications mobiles de haute qualité.",
   },
-  audience: {
-    notice: "Ce site compte ses visites avec Umami, sur mon propre serveur : pages vues, temps de lecture, site d'origine, type d'appareil et lieu approximatif. Aucun cookie, et votre adresse IP n'est pas enregistrée. Les mesures sont gardées 25 mois.",
-    refuse: "Ne pas compter mes visites",
-  },
   apps: {
      papillons: "Guide des Papillons de France",
      secrets: "Secrets de Lyon",
      kenottes: "Kenottes",
-     bivy: "Bivy Club"
+     bivy: "Bivy Club",
+     trainguessr: "TrainGuessr",
+     petitlecteur: "Petit Lecteur",
   },
   tools: {
     back_home: "Retour à l'accueil",
@@ -40,6 +38,34 @@ export const fr = {
     android_desc: "L'OS pour lequel je développe la plupart de mes apps",
     kmp_desc: "Le framework que j'utilise pour la logique cross-platform",
     swift_desc: "Le framework que j'utilise pour les apps iOS",
+  },
+  kenottes: {
+    meta_title: "Kenottes | Brossage guidé et récession gingivale",
+    meta_description: "Kenottes guide le brossage des personnes concernées par une récession gingivale ou une parodontite : 20 zones, trois brosses, suivi des saignements et des douleurs.",
+    tagline: "Brossage guidé pour les personnes concernées par une récession gingivale ou une parodontite.",
+    intro: "Kenottes minute un protocole à trois brosses, zone par zone. L'application indique où brosser, signale chaque changement et garde une trace des saignements et des douleurs.",
+    protocol_title: "Le protocole",
+    protocol_desc: "20 zones de 30 secondes, et 10 secondes pour changer de brosse. Les durées se règlent dans l'application.",
+    columns: { brush: "Brosse", area: "Surfaces", zones: "Zones", duration: "Durée" },
+    brushes: {
+      plate: { name: "Plate", area: "Surfaces larges" },
+      conique: { name: "Conique", area: "Espaces interdentaires" },
+      toiture: { name: "Toiture", area: "Faces internes" },
+    },
+    total: "Total avec les transitions",
+    tracking_title: "Le suivi",
+    tracking: [
+      { name: "Bilan", desc: "Après chaque séance, vous indiquez si vous avez saigné ou eu mal." },
+      { name: "Historique", desc: "Les séances, les saignements et les douleurs sont regroupés sur un écran." },
+      { name: "Alerte", desc: "Après trois bilans douloureux de suite, l'application suggère d'appeler votre dentiste." },
+    ],
+    condition_title: "La récession gingivale",
+    condition_desc: "C'est la perte de tissu au bord de la gencive, qui laisse apparaître la racine des dents. On parle couramment de déchaussement. Elle peut venir d'une parodontite, une maladie qui détruit l'os de soutien des dents, mais aussi d'un brossage trop agressif.",
+    sources: "Sources :",
+    source_msd: "Manuel MSD",
+    source_ufsbd: "UFSBD",
+    availability: "Application en développement pour iPhone et Android, pas encore disponible sur l'App Store ni sur Google Play.",
+    disclaimer: "Kenottes ne pose pas de diagnostic et ne remplace pas l'avis d'un chirurgien-dentiste. Suivez en priorité ses consignes de brossage.",
   },
   metadata: {
      title: "Jérémie Guillot | Développeur Mobile Freelance",
