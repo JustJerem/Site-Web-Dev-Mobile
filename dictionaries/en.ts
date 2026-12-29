@@ -26,7 +26,9 @@ export const en = {
      papillons: "Guide des Papillons de France",
      secrets: "Secrets de Lyon",
      kenottes: "Kenottes",
-     bivy: "Bivy Club"
+     bivy: "Bivy Club",
+     trainguessr: "TrainGuessr",
+     petitlecteur: "Petit Lecteur",
   },
   tools: {
     back_home: "Back to home",
@@ -40,6 +42,25 @@ export const en = {
     android_desc: "The OS I build most of my apps for",
     kmp_desc: "The framework I use for cross-platform logic",
     swift_desc: "The framework I use for iOS apps",
+  },
+  kenottes: {
+    meta_title: "Kenottes | The brushing timer for receding gums",
+    meta_description: "Kenottes guides toothbrushing for people with receding gums (gingival recession): zone by zone, with three brushes.",
+    tagline: "The brushing timer for people with receding gums.",
+    intro: "When gums recede (gingival recession), brushing takes more time and a precise rhythm. Kenottes shows where to brush, keeps time and tells you when to switch zone or brush.",
+    routine_title: "The routine",
+    routine_desc: "Twenty zones of 30 seconds, a little over ten minutes. Every duration can be adjusted.",
+    brushes: {
+      plate: { name: "Flat brush", desc: "The large surfaces, outside then inside: 8 zones." },
+      conique: { name: "Conical brush", desc: "The gaps between teeth: 4 zones." },
+      toiture: { name: "“Toiture” (roof-shaped) brush", desc: "The inner faces, often forgotten: 8 zones." },
+    },
+    features: [
+      "After each session, note any bleeding or pain.",
+      "Find all your sessions in the history.",
+      "After three painful check-ins in a row, the app suggests calling your dentist.",
+    ],
+    availability: "Kenottes is being built for iPhone and Android, in French. It is not on the App Store or Google Play yet. It does not replace a dentist's advice.",
   },
   metadata: {
      title: "Jérémie Guillot | Freelance Mobile Developer",

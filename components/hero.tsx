@@ -1,3 +1,4 @@
+import { AppsCluster } from "@/components/apps-cluster";
 import { content } from "@/data/content";
 import Link from "next/link";
 import { Github, Linkedin, Rss } from "lucide-react";
@@ -28,70 +29,7 @@ export function Hero({ dictionary, lang }: { dictionary: Awaited<ReturnType<type
         <div className="mt-8 flex flex-wrap items-center gap-3 text-3xl font-light leading-snug tracking-tight text-zinc-900 sm:text-4xl dark:text-zinc-50">
           <span>{dictionary.hero.build_apps}</span>
           
-          {/* Apps Cluster */}
-          <span className="inline-flex relative group/apps gap-2 sm:gap-0">
-             
-             {/* App 1: Kenottes */}
-             <div className="relative group/app1">
-                <Image
-                  src="/images/kenottes.png"
-                  alt={dictionary.apps.kenottes}
-                  width={40}
-                  height={40}
-                  className="rounded-xl shadow-sm border border-black/10 sm:transform sm:-rotate-6 sm:group-hover/apps:rotate-0 sm:group-hover/apps:translate-x-0 sm:translate-x-2 transition-all duration-200 relative z-10 cursor-pointer hover:z-20 object-cover bg-white"
-                />
-                <span className="absolute -top-10 left-1/2 -translate-x-1/2 bg-black text-white px-2.5 py-1 rounded-xl bg-opacity-90 text-xs opacity-0 group-hover/app1:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-                  {dictionary.apps.kenottes}
-                </span>
-             </div>
-
-             {/* App 2: Papillons */}
-             <div className="relative group/app2">
-                <Link href="https://play.google.com/store/apps/details?id=com.jeremieguillot.butterfly&hl=fr" target="_blank">
-                  <Image
-                    src="/images/papillons.png"
-                    alt={dictionary.apps.papillons}
-                    width={40}
-                    height={40}
-                    className="rounded-xl shadow-sm border border-black/10 sm:transform sm:rotate-3 sm:group-hover/apps:rotate-0 sm:group-hover/apps:translate-x-2 sm:translate-x-0 transition-all duration-200 relative z-20 cursor-pointer hover:z-30 object-cover bg-white"
-                  />
-                  <span className="absolute -top-10 left-1/2 -translate-x-1/2 bg-black text-white px-2.5 py-1 rounded-xl bg-opacity-90 text-xs opacity-0 group-hover/app2:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-                    {dictionary.apps.papillons}
-                  </span>
-                </Link>
-             </div>
-
-             {/* App 3: Secrets de Lyon */}
-             <div className="relative group/app3">
-                <Link href="https://www.secretsdelyon.fr" target="_blank">
-                  <Image
-                    src="/images/secrets.png"
-                    alt={dictionary.apps.secrets}
-                    width={40}
-                    height={40}
-                    className="rounded-xl shadow-sm border border-black/10 sm:transform sm:-rotate-6 sm:group-hover/apps:rotate-0 sm:group-hover/apps:translate-x-4 sm:-translate-x-4 transition-all duration-200 relative z-30 cursor-pointer hover:z-40 object-cover bg-white"
-                  />
-                  <span className="absolute -top-10 left-1/2 -translate-x-1/2 bg-black text-white px-2.5 py-1 rounded-xl bg-opacity-90 text-xs opacity-0 group-hover/app3:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-                    {dictionary.apps.secrets}
-                  </span>
-                </Link>
-             </div>
-
-             {/* App 4: Bivy Club */}
-             <div className="relative group/app4">
-                <Image
-                  src="/images/bivy.png"
-                  alt={dictionary.apps.bivy}
-                  width={40}
-                  height={40}
-                  className="rounded-xl shadow-sm border border-black/10 sm:transform sm:rotate-3 sm:group-hover/apps:rotate-0 sm:group-hover/apps:translate-x-8 sm:-translate-x-8 transition-all duration-200 relative z-40 cursor-pointer hover:z-50 object-cover bg-white"
-                />
-                <span className="absolute -top-10 left-1/2 -translate-x-1/2 bg-black text-white px-2.5 py-1 rounded-xl bg-opacity-90 text-xs opacity-0 group-hover/app4:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-                  {dictionary.apps.bivy}
-                </span>
-             </div>
-
-          </span>
+          <AppsCluster dictionary={dictionary} lang={lang} />
 
           <span>{dictionary.hero.share_knowledge}</span>
           

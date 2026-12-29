@@ -26,7 +26,9 @@ export const fr = {
      papillons: "Guide des Papillons de France",
      secrets: "Secrets de Lyon",
      kenottes: "Kenottes",
-     bivy: "Bivy Club"
+     bivy: "Bivy Club",
+     trainguessr: "TrainGuessr",
+     petitlecteur: "Petit Lecteur",
   },
   tools: {
     back_home: "Retour à l'accueil",
@@ -40,6 +42,25 @@ export const fr = {
     android_desc: "L'OS pour lequel je développe la plupart de mes apps",
     kmp_desc: "Le framework que j'utilise pour la logique cross-platform",
     swift_desc: "Le framework que j'utilise pour les apps iOS",
+  },
+  kenottes: {
+    meta_title: "Kenottes | Le minuteur de brossage pour gencives fragiles",
+    meta_description: "Kenottes guide le brossage des personnes qui ont une récession gingivale (déchaussement des dents) : zone par zone, avec trois brosses.",
+    tagline: "Le minuteur de brossage pour les dents qui se déchaussent.",
+    intro: "Quand la gencive se rétracte (on parle de récession gingivale), le brossage demande plus de temps et un rythme précis. Kenottes indique où brosser, compte le temps et vous prévient quand il faut changer de zone ou de brosse.",
+    routine_title: "La routine",
+    routine_desc: "Vingt zones de 30 secondes, soit un peu plus de dix minutes. Chaque durée se règle.",
+    brushes: {
+      plate: { name: "Brosse plate", desc: "Les surfaces larges, à l'extérieur puis à l'intérieur : 8 zones." },
+      conique: { name: "Brosse conique", desc: "Les espaces entre les dents : 4 zones." },
+      toiture: { name: "Brosse toiture", desc: "Les faces internes, souvent oubliées : 8 zones." },
+    },
+    features: [
+      "Après chaque brossage, notez les saignements et les douleurs.",
+      "Retrouvez toutes vos sessions dans l'historique.",
+      "Après trois bilans douloureux de suite, l'app vous suggère d'appeler votre dentiste.",
+    ],
+    availability: "Kenottes est développée pour iPhone et Android. Elle n'est pas encore disponible sur l'App Store ni sur Google Play. Elle ne remplace pas l'avis d'un dentiste.",
   },
   metadata: {
      title: "Jérémie Guillot | Développeur Mobile Freelance",
