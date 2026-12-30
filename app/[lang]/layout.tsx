@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "../globals.css";
 import { AudienceScript } from "@/components/audience";
@@ -8,11 +7,6 @@ const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
 });
-
-export const metadata: Metadata = {
-  title: "Jérémie Guillot | Freelance Mobile Developer",
-  description: "Portfolio of Jérémie Guillot, Freelance Mobile Developer.",
-};
 
 export async function generateStaticParams() {
   return i18n.locales.map((locale) => ({ lang: locale }));

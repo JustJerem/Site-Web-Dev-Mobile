@@ -1,0 +1,5 @@
+# Tous les robots sont les bienvenus, y compris ceux des intelligences artificielles.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.jeremieguillot.com/sitemap.xml

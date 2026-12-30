@@ -28,6 +28,7 @@ export const fr = {
   },
   tools: {
     back_home: "Retour à l'accueil",
+    meta_description: "Les outils que Jérémie Guillot, développeur mobile freelance, utilise pour créer ses apps : Kotlin Multiplatform, Swift, Firebase, Appwrite, RevenueCat.",
     title: "Les outils qui propulsent mes apps",
     firebase_desc: "Le backend que j'utilise",
     appwrite_desc: "Un autre backend que j'utilise",
@@ -69,6 +70,6 @@ export const fr = {
   },
   metadata: {
      title: "Jérémie Guillot | Développeur Mobile Freelance",
-     description: "Portfolio de Jérémie Guillot, Développeur Mobile Freelance."
+     description: "Jérémie Guillot, développeur mobile freelance iOS et Android. Ses projets : Kenottes, Guide des Papillons de France, Secrets de Lyon, Bivy Club, TrainGuessr et Petit Lecteur."
   }
 };

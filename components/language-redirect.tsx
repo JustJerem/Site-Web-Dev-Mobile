@@ -2,9 +2,10 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { i18n } from "../i18n-config";
+import { i18n } from "@/i18n-config";
 
-export default function RootPage() {
+/** Sends the visitor to the site in their language. */
+export function LanguageRedirect() {
   const router = useRouter();
 
   useEffect(() => {
@@ -21,9 +22,5 @@ export default function RootPage() {
     router.replace(`/${isSupported ? preferredLang : i18n.defaultLocale}${location.search}`);
   }, [router]);
 
-  return (
-    <div style={{ display: "flex", justifyContent: "center", alignItems: "center", height: "100vh", fontFamily: "sans-serif" }}>
-      <p>Loading...</p>
-    </div>
-  );
+  return null;
 }

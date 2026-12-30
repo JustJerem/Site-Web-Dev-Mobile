@@ -1,0 +1,25 @@
+# Jérémie Guillot
+
+> Développeur mobile freelance. Il crée des applications iOS et Android et aide les entreprises à créer des applications mobiles de haute qualité. (Freelance iOS and Android developer.)
+
+Technologies : Android, Kotlin Multiplatform (KMP), Swift, Firebase, Appwrite, RevenueCat.
+
+## Site
+
+- [Accueil](https://www.jeremieguillot.com/fr): présentation et projets, en français
+- [Home](https://www.jeremieguillot.com/en): introduction and projects, in English
+- [Outils](https://www.jeremieguillot.com/fr/tools): les outils et technologies qu'il utilise
+
+## Projets
+
+- [Guide des Papillons de France](https://guidedespapillons.fr/): guide gratuit pour identifier les papillons de jour de France métropolitaine, sur le web, iPhone et Android
+- [Secrets de Lyon](https://www.secretsdelyon.fr): application qui raconte une anecdote sur Lyon par jour
+- [Petit Lecteur](https://petitlecteur.fr/): contes audio gratuits pour apprendre à lire, du CP au CE2, sur iPhone et iPad
+- [TrainGuessr](https://trainguessr.com/): jeux quotidiens gratuits sur le réseau ferré français, sur le web
+- [Bivy Club](https://bivy.club/): carte de la réglementation du bivouac et des points d'eau en France
+- [Kenottes](https://www.jeremieguillot.com/fr/kenottes): brossage de dents guidé pour les personnes concernées par une récession gingivale ou une parodontite, application en développement
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/jeremie-guillot-freelance-android/)
+- [GitHub](https://github.com/JustJerem)
