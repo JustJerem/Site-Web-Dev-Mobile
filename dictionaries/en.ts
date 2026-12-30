@@ -28,6 +28,7 @@ export const en = {
   },
   tools: {
     back_home: "Back to home",
+    meta_description: "The tools Jérémie Guillot, freelance mobile developer, uses to build his apps: Kotlin Multiplatform, Swift, Firebase, Appwrite, RevenueCat.",
     title: "Things that power my apps",
     firebase_desc: "The backend I use",
     appwrite_desc: "Another backend I use",
@@ -69,6 +70,6 @@ export const en = {
   },
   metadata: {
      title: "Jérémie Guillot | Freelance Mobile Developer",
-     description: "Portfolio of Jérémie Guillot, Freelance Mobile Developer."
+     description: "Jérémie Guillot, freelance iOS and Android developer. His projects: Kenottes, Guide des Papillons de France, Secrets de Lyon, Bivy Club, TrainGuessr and Petit Lecteur."
   }
 };

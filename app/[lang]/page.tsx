@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
 import { Hero } from "@/components/hero";
 import { getDictionary } from "@/dictionaries/get-dictionary";
 import { Locale } from "@/i18n-config";
+import { pageMetadata } from "@/lib/seo";
+
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang as Locale);
+  return pageMetadata({ ...dictionary.metadata, lang });
+}
 
 export default async function Home({
   params,

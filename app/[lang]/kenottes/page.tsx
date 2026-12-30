@@ -4,13 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { getDictionary } from "@/dictionaries/get-dictionary";
 import { Locale } from "@/i18n-config";
+import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ lang: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang } = await params;
   const { kenottes } = await getDictionary(lang as Locale);
-  return { title: kenottes.meta_title, description: kenottes.meta_description };
+  return pageMetadata({ title: kenottes.meta_title, description: kenottes.meta_description, lang, path: "/kenottes" });
 }
 
 /** Default protocol of the app: 30 seconds per zone, 10 seconds between two brushes. */

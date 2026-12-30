@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import { content } from "@/data/content";
 import { ArrowLeft, CornerDownRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { getDictionary } from "@/dictionaries/get-dictionary";
 import { Locale } from "@/i18n-config";
+import { pageMetadata } from "@/lib/seo";
 
 interface Tool {
   name: string;
@@ -68,6 +70,12 @@ const tools: Tool[] = [
     url: "https://www.swift.org/",
   },
 ];
+
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang as Locale);
+  return pageMetadata({ title: `${dictionary.tools.title} | Jérémie Guillot`, description: dictionary.tools.meta_description, lang, path: "/tools" });
+}
 
 export default async function ToolsPage({
   params,
