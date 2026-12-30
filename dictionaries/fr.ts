@@ -50,14 +50,14 @@ export const fr = {
     brushes: {
       plate: { name: "Plate", area: "Surfaces larges" },
       conique: { name: "Conique", area: "Espaces interdentaires" },
-      toiture: { name: "Toiture", area: "Faces internes" },
+      toiture: { name: "En V", area: "Faces externes et internes" },
     },
     total: "Total avec les transitions",
     tracking_title: "Le suivi",
     tracking: [
       { name: "Bilan", desc: "Après chaque séance, vous indiquez si vous avez saigné ou eu mal." },
       { name: "Historique", desc: "Les séances, les saignements et les douleurs sont regroupés sur un écran." },
-      { name: "Alerte", desc: "Après trois bilans douloureux de suite, l'application suggère d'appeler votre dentiste." },
+      { name: "Alerte", desc: "Après trois jours de douleur de suite, l'application conseille de contacter votre dentiste." },
     ],
     condition_title: "La récession gingivale",
     condition_desc: "C'est la perte de tissu au bord de la gencive, qui laisse apparaître la racine des dents. On parle couramment de déchaussement. Elle peut venir d'une parodontite, une maladie qui détruit l'os de soutien des dents, mais aussi d'un brossage trop agressif.",

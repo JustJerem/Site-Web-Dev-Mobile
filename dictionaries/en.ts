@@ -50,14 +50,14 @@ export const en = {
     brushes: {
       plate: { name: "Flat", area: "Large surfaces" },
       conique: { name: "Conical", area: "Interdental spaces" },
-      toiture: { name: "Roof-shaped", area: "Inner surfaces" },
+      toiture: { name: "V-cut", area: "Outer and inner surfaces" },
     },
     total: "Total with transitions",
     tracking_title: "Tracking",
     tracking: [
       { name: "Check-in", desc: "After each session, you report any bleeding or pain." },
       { name: "History", desc: "Sessions, bleeding and pain are gathered on one screen." },
-      { name: "Alert", desc: "After three painful check-ins in a row, the app suggests calling your dentist." },
+      { name: "Alert", desc: "After three days of pain in a row, the app advises contacting your dentist." },
     ],
     condition_title: "Gingival recession",
     condition_desc: "It is the loss of tissue at the gum line, which exposes the roots of the teeth. It is commonly called receding gums. It can result from periodontitis, a disease that destroys the bone supporting the teeth, but also from brushing too hard.",
